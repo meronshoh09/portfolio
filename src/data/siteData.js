@@ -12,8 +12,8 @@ export const person = {
   intro:
     "Men Specialty Coffee, espresso ekstraksiyasi, latte art va brewing bo'yicha amaliy tajribaga ega baristaman. Kofe madaniyatini rivojlantirish va barlarni premium darajaga olib chiqishga yordam beraman.",
   // ⬇️ Rasmni almashtirish: public/images/hero.jpg qo'ying va shu yerda nomini yozing
-  heroImage: img('hero.svg'),
-  aboutImage: img('about.svg'),
+  heroImage: img('hero.jpg'),
+  aboutImage: img('about.jpg'),
 }
 
 export const links = {
